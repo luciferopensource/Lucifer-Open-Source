@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T20:00:02.051Z",
+  "updatedAt": "2026-12-23T21:14:45.628Z",
   "repo": "luciferopensource/Lucifer-Open-Source",
-  "releaseNotes": "LUCIFER OPEN SOURCE IPTV - Android phone 1.4.2 + Android TV 0.5.0 + PC 0.8.8 + TV 0.5.0.\n\nAndroid phone 1.4.2 fixes StreamBox / JioTv Plus playback (feed #EXTHTTP Cookie headers and every ClearKey KID:KEY pair are parsed, and no invented Referer is sent to Jio CDNs).\n\nAndroid TV 0.5.0 is the complete LUCIFER redesign: the same LUCIFER TV UI as webOS/Tizen (home, source manager with on-screen keyboard, appearance controls, player HUD) with native Media3 ExoPlayer ClearKey DASH/HLS playback, StreamBox ID replacement and a native SHA-256 verified APK updater.\n\nAll TV apps now fetch the update manifest through a CORS-safe raw GitHub mirror and the Later / Update popup uses Chrome 52 / webOS 5 compatible CSS.",
+  "releaseNotes": "LUCIFER OPEN SOURCE IPTV 0.6.0 / phone 1.5.0 / Windows 0.8.9 - Phone Remote & Sync.\n\nScan the TV QR with the LUCIFER phone app to pair. Use the phone as a remote (D-pad, Back/Home/Menu, volume, channel keys, search typing), send a StreamBox ID/link straight to the TV without TV keyboard typing, and sync sources, favourites and settings between phone and TV.\n\nWorks over the home Wi-Fi on Android TV, LG webOS and Windows desktop. Android TV / LG webOS / Windows show the QR under Settings -> Phone Remote & Sync. The phone can also export/import a JSON backup.\n\nAll previous fixes are included: StreamBox ClearKey / cookie playback, LUCIFER TV redesign, reliable StreamBox ID replacement and update popup/mirror fixes. Samsung Tizen widgets cannot host a local LAN server, so Tizen shows that explanation (its LUCIFER UI/updater fixes are still included; WGT must be signed to install).",
   "platforms": {
     "android": {
-      "versionName": "1.4.2",
-      "versionCode": 9,
+      "versionName": "1.5.0",
+      "versionCode": 10,
       "file": "Lucifer-Open-Source-IPTV-release.apk",
       "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/Lucifer-Open-Source-IPTV-release.apk",
-      "sha256": "09c379dcfc28eaa8e69a064d93c3b9594d026c300b7d5b401d85a22d09e5e3ae",
-      "size": 3997323,
-      "notes": "LUCIFER OPEN SOURCE IPTV 1.4.2 for Android phones:\n- StreamBox / JioTv Plus channels (Star Sports 2 HD, Cartoon Network HD+, Star Gold HD etc.) play reliably: #EXTHTTP Cookie headers from the feed are forwarded\n- every ClearKey KID:KEY pair (audio + video) is parsed and loaded\n- no invented Referer is added for Jio CDNs (it caused HTTP 403)\n- Free TV link save accepts any valid streambox://open/token link even if the resolver is briefly unavailable, then refreshes in the background\n- adding a new source to an active-source filter auto-selects it so new IDs stop showing \"No channels\"\n- Later / Update popup downloads the APK with SHA-256 verification and installs over the existing app (data preserved)."
+      "sha256": "4d95a197bdaaf2e6682fba37d799c3edebd0178f67e3ee5c65cb917aca8df3c4",
+      "size": 4104267,
+      "notes": "LUCIFER OPEN SOURCE IPTV 1.5.0 for Android phones:\n- NEW Phone Remote & Sync: scan a TV QR (or enter TV address + 6-digit code) to pair with Android TV, LG webOS or Windows desktop\n- Remote: D-pad, OK, Back/Home/Menu, channel +/-, volume/mute, and a Search box that types on the TV\n- Send StreamBox ID/link to TV: paste a 32-char token or streambox://open/ link, replace Main source or add as new source (no TV on-screen keyboard)\n- Sync: pull sources, favourites and appearance from TV to phone, or push phone data to TV; TV-only settings are carried when hopping TVs\n- Export / Import JSON backup file\n- Keeps 1.4.2 fixes: feed #EXTHTTP cookies, all ClearKey pairs, no forced Jio Referer, resilient StreamBox link save\n- Existing release signing key: installs over the old app and keeps data."
     },
     "windows": {
-      "version": "0.8.8",
-      "versionName": "0.8.8",
+      "version": "0.8.9",
+      "versionName": "0.8.9",
       "file": "LUCIFER-OPEN-SOURCE-IPTV-Desktop-x64.exe",
       "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/LUCIFER-OPEN-SOURCE-IPTV-Desktop-x64.exe",
-      "sha256": "9ff0d067b9df0f8b83799294d7b0e386d5a63937b25e62a9698ef1b4fb3199b6",
-      "size": 121801606,
-      "notes": "Playback fix for StreamBox / JioTv Plus channels like Star Sports 2 HD and Cartoon Network HD+:\n- feed #EXTHTTP headers (CDN cookie) are now read and sent through the local playback proxy\n- all ClearKey KID:KEY pairs (audio + video) are loaded\n- no foreign Referer is added for Jio CDNs (it caused HTTP 403 on jiotvmblive)\n\nAutomatic update check + Later / Update popup. Update downloads the new installer with SHA-256 verification, runs the silent installer and restarts the app."
+      "sha256": "f92d6a6032d72a2fbf22bd54a8d17f1a1f26705c20900c0f37f8e1d80574749c",
+      "size": 121822261,
+      "notes": "LUCIFER OPEN SOURCE IPTV 0.8.9 for Windows:\n- NEW Phone Remote & Sync: Settings -> Phone Remote & Sync shows a QR; pair the LUCIFER phone app on the same Wi-Fi\n- Phone remote controls D-pad, OK, Back/Home/Menu, channels, player volume/mute and TV search typing\n- Send StreamBox ID/link from phone directly to the desktop app (replace Main source or add new)\n- Sync sources, favourites and appearance between phone and desktop; Export / Import JSON backup files from the dialog\n- LAN server binds only private network addresses, requires the 6-digit QR pairing code, token auth and persists paired phones\n- Includes 0.8.8 playback fixes: feed #EXTHTTP cookie headers, all ClearKey pairs, no forced Jio Referer"
     },
     "androidtv": {
-      "version": "0.5.0",
-      "versionName": "0.5.0",
-      "versionCode": 6,
+      "version": "0.6.0",
+      "versionName": "0.6.0",
+      "versionCode": 7,
       "file": "Lucifer-Open-Source-IPTV-AndroidTV.apk",
       "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/Lucifer-Open-Source-IPTV-AndroidTV.apk",
-      "sha256": "5bca0948ac874080f31e713588ea3951f467e52fb7bf6e6d1935776a4e1ab183",
-      "size": 7168061,
-      "notes": "LUCIFER OPEN SOURCE IPTV 0.5.0 for Android TV:\n- complete LUCIFER redesign with new icon and TV banner; installs over the old VISTAAR app (same package and signing key, old data/onboarding kept where possible)\n- same LUCIFER TV frontend as webOS/Tizen: Home, Free TV, HD, Favourites, Settings, Appearance (Glass / Liquid / Blur) and StreamBox source manager with TV on-screen keyboard\n- edit / replace an expired StreamBox ID, add a new token or remove a source; changes stay selected and reload channels with cached-feed fallback\n- native Media3 ExoPlayer playback for StreamBox ClearKey DASH and HLS with feed #EXTHTTP cookie headers (no invented Referer), plus D-pad / OK / Back support\n- Later / Update popup checks the LUCIFER manifest; Update downloads the APK with SHA-256 verification and opens the system installer."
+      "sha256": "e4ee092abd45dc7e3223b3092a185d1e0802949987667173aa14042a381c5c8c",
+      "size": 6783847,
+      "notes": "LUCIFER OPEN SOURCE IPTV 0.6.0 for Android TV:\n- NEW Phone Remote & Sync native LAN server: Settings -> Phone Remote & Sync shows a QR + 6-digit code; paired phones persist across app restarts\n- LUCIFER phone app can scan the QR and control D-pad/OK/Back/Home/Menu, channel keys, system volume/mute and Search typing; native PlayerActivity responds to play/pause, seek and Back while watching\n- Send StreamBox ID/link from phone (replace Main source or add new) with duplicate protection and automatic reload\n- Sync sources (by id/name), favourites (by channel name) and appearance with phone; TV-only settings carried between TVs\n- Includes 0.5.0 LUCIFER redesign, native Media3 ExoPlayer ClearKey DASH/HLS playback, #EXTHTTP cookies, reliable source replacement, and native SHA-256 APK updater."
     },
     "webos": {
-      "version": "0.5.0",
-      "versionName": "0.5.0",
-      "file": "Lucifer-Open-Source-IPTV-webOS-0.5.0.ipk",
-      "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/Lucifer-Open-Source-IPTV-webOS-0.5.0.ipk",
-      "sha256": "f3c819edc9805d29537abd23269d0c44273c2bdc3215fa05814d7854896561bd",
-      "size": 475666,
-      "notes": "LUCIFER OPEN SOURCE IPTV 0.5.0 for LG webOS TV:\n- full LUCIFER rebrand with new icon, title and helper service\n- mouse / Magic Remote hover effects, StreamBox source manager with TV on-screen keyboard, multi-source selection and reliable ID replacement (cached-feed fallback + background reload)\n- Appearance controls: Glass / Liquid / Blur sliders, themes and fonts with TV D-pad support\n- player HUD with seek bar, mute button and in-app volume bar controlled by the remote\n- playback fix for StreamBox channels (feed cookie headers + all ClearKey pairs), helper service keep-alive heartbeat and CDN DNS fallback\n- Later / Update popup now fetches the raw GitHub manifest mirror and uses webOS 5 / Chromium 68 compatible CSS; Update opens the webOS browser download link."
+      "version": "0.6.0",
+      "versionName": "0.6.0",
+      "file": "Lucifer-Open-Source-IPTV-webOS-0.6.0.ipk",
+      "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/Lucifer-Open-Source-IPTV-webOS-0.6.0.ipk",
+      "sha256": "6aa6f09c728f4c0184230fd0365e643f1846862b213941683d4677e8dac69068",
+      "size": 495638,
+      "notes": "LUCIFER OPEN SOURCE IPTV 0.6.0 for LG webOS TV:\n- NEW Phone Remote & Sync in Settings: helper service starts a LAN server and the TV shows a pairing QR + 6-digit code\n- LUCIFER phone app can scan the TV QR to pair, then use D-pad/OK/Back/Home/Menu, channel keys, player volume/mute and Search typing\n- Send StreamBox ID/link from phone to TV (replace Main source or add new) and sync sources/favourites/appearance\n- Paired phones are remembered in TV storage and restored if the helper service restarts\n- Includes all 0.5.0 fixes: LUCIFER UI, source manager + TV OSK, Glass/Liquid/Blur, HUD, Playback cookie/ClearKey fix, heartbeat/DNS fallback and updater mirror/CSS fixes."
     },
     "tizen": {
-      "version": "0.5.0",
-      "versionName": "0.5.0",
-      "file": "Lucifer-Open-Source-IPTV-Tizen-0.5.0.wgt",
-      "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/Lucifer-Open-Source-IPTV-Tizen-0.5.0.wgt",
-      "sha256": "942cf59a6d7085986a80772a883d2da3a778265a8ecafc10e5838135c29b04fa",
-      "size": 526893,
-      "notes": "LUCIFER OPEN SOURCE IPTV 0.5.0 for Samsung Tizen TV (unsigned WGT; sign with your Samsung/Tizen certificate profile before installing):\n- full LUCIFER rebrand with new icon/title and no Vistaar branding\n- StreamBox source manager (add / edit / replace ID / remove), appearance Glass / Liquid / Blur controls and TV HUD\n- playback metadata fix (feed #EXTHTTP cookie + all ClearKey pairs)\n- Later / Update popup using the raw GitHub manifest mirror and Chromium 69 compatible CSS."
+      "version": "0.6.0",
+      "versionName": "0.6.0",
+      "file": "Lucifer-Open-Source-IPTV-Tizen-0.6.0.wgt",
+      "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/Lucifer-Open-Source-IPTV-Tizen-0.6.0.wgt",
+      "sha256": "112c45410badda495df63976ef9a16315b0acc60f8036249f57890575405070e",
+      "size": 545285,
+      "notes": "LUCIFER OPEN SOURCE IPTV 0.6.0 for Samsung Tizen TV (unsigned WGT; sign with your Samsung/Tizen certificate profile before installing):\n- LUCIFER rebrand/UI, StreamBox source manager, appearance Glass/Liquid/Blur controls, TV HUD and updater mirror fixes\n- Note: Samsung Tizen web widgets cannot host a local LAN pairing server, so Phone Remote & Sync shows an explanation on Tizen; use the LUCIFER phone app with Android TV, LG webOS or Windows for live remote, and phone Export/Import backup for manual data transfer\n- Must be signed and installed over the old VISTAAR widget."
     }
   }
 }
