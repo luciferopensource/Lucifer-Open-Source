@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T19:56:16.173Z",
+  "updatedAt": "2026-12-23T20:00:02.051Z",
   "repo": "luciferopensource/Lucifer-Open-Source",
   "releaseNotes": "LUCIFER OPEN SOURCE IPTV - Android phone 1.4.2 + Android TV 0.5.0 + PC 0.8.8 + TV 0.5.0.\n\nAndroid phone 1.4.2 fixes StreamBox / JioTv Plus playback (feed #EXTHTTP Cookie headers and every ClearKey KID:KEY pair are parsed, and no invented Referer is sent to Jio CDNs).\n\nAndroid TV 0.5.0 is the complete LUCIFER redesign: the same LUCIFER TV UI as webOS/Tizen (home, source manager with on-screen keyboard, appearance controls, player HUD) with native Media3 ExoPlayer ClearKey DASH/HLS playback, StreamBox ID replacement and a native SHA-256 verified APK updater.\n\nAll TV apps now fetch the update manifest through a CORS-safe raw GitHub mirror and the Later / Update popup uses Chrome 52 / webOS 5 compatible CSS.",
   "platforms": {
@@ -28,8 +28,8 @@
       "versionCode": 6,
       "file": "Lucifer-Open-Source-IPTV-AndroidTV.apk",
       "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/Lucifer-Open-Source-IPTV-AndroidTV.apk",
-      "sha256": "288b5e69c5e823e3a3661109dbb679066dd47322f9a01e612e19b40abd91b300",
-      "size": 7168063,
+      "sha256": "5bca0948ac874080f31e713588ea3951f467e52fb7bf6e6d1935776a4e1ab183",
+      "size": 7168061,
       "notes": "LUCIFER OPEN SOURCE IPTV 0.5.0 for Android TV:\n- complete LUCIFER redesign with new icon and TV banner; installs over the old VISTAAR app (same package and signing key, old data/onboarding kept where possible)\n- same LUCIFER TV frontend as webOS/Tizen: Home, Free TV, HD, Favourites, Settings, Appearance (Glass / Liquid / Blur) and StreamBox source manager with TV on-screen keyboard\n- edit / replace an expired StreamBox ID, add a new token or remove a source; changes stay selected and reload channels with cached-feed fallback\n- native Media3 ExoPlayer playback for StreamBox ClearKey DASH and HLS with feed #EXTHTTP cookie headers (no invented Referer), plus D-pad / OK / Back support\n- Later / Update popup checks the LUCIFER manifest; Update downloads the APK with SHA-256 verification and opens the system installer."
     },
     "webos": {
@@ -37,8 +37,8 @@
       "versionName": "0.5.0",
       "file": "Lucifer-Open-Source-IPTV-webOS-0.5.0.ipk",
       "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/Lucifer-Open-Source-IPTV-webOS-0.5.0.ipk",
-      "sha256": "adea6e083293c269bb38a6548a75b3089c07608d99515c498e0c6d799c070983",
-      "size": 475676,
+      "sha256": "f3c819edc9805d29537abd23269d0c44273c2bdc3215fa05814d7854896561bd",
+      "size": 475666,
       "notes": "LUCIFER OPEN SOURCE IPTV 0.5.0 for LG webOS TV:\n- full LUCIFER rebrand with new icon, title and helper service\n- mouse / Magic Remote hover effects, StreamBox source manager with TV on-screen keyboard, multi-source selection and reliable ID replacement (cached-feed fallback + background reload)\n- Appearance controls: Glass / Liquid / Blur sliders, themes and fonts with TV D-pad support\n- player HUD with seek bar, mute button and in-app volume bar controlled by the remote\n- playback fix for StreamBox channels (feed cookie headers + all ClearKey pairs), helper service keep-alive heartbeat and CDN DNS fallback\n- Later / Update popup now fetches the raw GitHub manifest mirror and uses webOS 5 / Chromium 68 compatible CSS; Update opens the webOS browser download link."
     },
     "tizen": {
@@ -46,8 +46,8 @@
       "versionName": "0.5.0",
       "file": "Lucifer-Open-Source-IPTV-Tizen-0.5.0.wgt",
       "url": "https://github.com/luciferopensource/Lucifer-Open-Source/releases/latest/download/Lucifer-Open-Source-IPTV-Tizen-0.5.0.wgt",
-      "sha256": "7370734a57b004b14051c06b3f1c2414563f5f2d1ad0517c7205b9506e92dd76",
-      "size": 526901,
+      "sha256": "942cf59a6d7085986a80772a883d2da3a778265a8ecafc10e5838135c29b04fa",
+      "size": 526893,
       "notes": "LUCIFER OPEN SOURCE IPTV 0.5.0 for Samsung Tizen TV (unsigned WGT; sign with your Samsung/Tizen certificate profile before installing):\n- full LUCIFER rebrand with new icon/title and no Vistaar branding\n- StreamBox source manager (add / edit / replace ID / remove), appearance Glass / Liquid / Blur controls and TV HUD\n- playback metadata fix (feed #EXTHTTP cookie + all ClearKey pairs)\n- Later / Update popup using the raw GitHub manifest mirror and Chromium 69 compatible CSS."
     }
   }
